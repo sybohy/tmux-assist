@@ -1,0 +1,33 @@
+{
+  "name": "tmux-assist",
+  "version": "1.0.0",
+  "description": "A tiny interactive CLI to list and (re)attach to tmux sessions without remembering their names.",
+  "type": "module",
+  "bin": {
+    "tmux-assist": "bin/tmux-assist.js",
+    "tma": "bin/tmux-assist.js"
+  },
+  "scripts": {
+    "start": "node bin/tmux-assist.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin",
+    "src"
+  ],
+  "keywords": [
+    "tmux",
+    "cli",
+    "session",
+    "attach",
+    "terminal"
+  ],
+  "license": "MIT",
+  "author": "sybohy",
+  "dependencies": {
+    "@inquirer/prompts": "^7.2.0"
+  }
+}
